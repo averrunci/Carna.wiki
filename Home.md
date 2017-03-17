@@ -1,1 +1,1 @@
-Welcome to the Carna wiki!
+[Carna Documentation](Carna-Documentation)
