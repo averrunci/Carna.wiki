@@ -5,4 +5,4 @@
   * Steps
   * Initialization/Cleanup
   * Reporters
-  * [Configuration](../Configuration)
+  * [Configuration](Configuration)
