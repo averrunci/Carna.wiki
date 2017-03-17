@@ -218,7 +218,7 @@ For example:
 ## parallel
 Type: boolean
 
-Specifies the value that indicates whether to be able to run child fixtures in parallel. The default value is true.
+Specifies the value that indicates whether to be able to run in parallel child fixtures of the fixture that is specified that CanRunParallel is true. The default value is true.
 
 For example:
 ```json
