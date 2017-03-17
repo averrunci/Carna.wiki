@@ -1,0 +1,87 @@
+## Console Runner
+
+### Installation
+
+#### .NET Framework 4.6
+
+Runs the following command in the Package Manager Console.
+
+```
+PM> Install-Package CarnaConsoleRunner
+```
+
+#### .NET Core
+
+1. Creates the console application.
+```
+dotnet new console
+```
+
+2. Add the Carna.ConsoleRunner package.
+```
+dotnet add package Carna.ConsoleRunner
+```
+
+3. Fixes Program.cs as follows.
+```cs
+using Carna.ConsoleRunner;
+
+namespace Lib.Spec
+{
+    static class Program
+    {
+        static int Main(string[] args) => CarnaConsoleRunner.Run(args);
+    }
+}
+```
+
+4. Adds "carna-runner-settings.json" file.
+```json
+{
+  "assemblies": [
+    "Lib.Spec.dll"
+  ],
+  "reporters": [
+    {
+      "reporter": {
+        "type": "Carna.ConsoleRunner.Reporters.ConsoleFixtureReporter,Carna.ConsoleRunner",
+        "options": {
+          "stepVisible": true
+        }
+      }
+    }
+  ]
+}
+```
+
+### Usage
+
+(.NET Framework 4.6)
+```
+> CarnaConsoleRunner.exe [options] [assembly file]
+```
+(.NET Core)
+```
+> dotnet run [options] [assembly file]
+```
+
+If an assembly or settings file is not specified, the console runner uses the settings file the name of which is "carna-runner-settings.json" in the current working directory.
+
+### Options
+
+#### /settings:&lt;path&gt;
+Specifies the carna runner settings file path. (Short form: /s)
+
+#### /filter:&lt;patter&gt;
+Specifies the pattern of the full name of the fixture method or tag with the regular expression. (Short form: /f)
+
+#### /help
+Displays the usage message. (Short form: /h or /?)
+
+For example:
+```
+> CarnaConsoleRunner.exe /f:T.+Story Lib.Spec.dll Core.Spec.dll
+```
+```
+> CarnaConsoleRunner.exe /s:settings.json
+```
