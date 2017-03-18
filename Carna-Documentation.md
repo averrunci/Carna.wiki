@@ -1,7 +1,7 @@
 ## Table of Contents
 * Getting Started
 * Features
-  * Attributes
+  * [Attributes](Attributes)
   * [Steps](Steps)
   * [Initialization and Cleanup](Initialization-and-Cleanup)
 * [Runners](Runners)
