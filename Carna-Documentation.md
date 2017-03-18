@@ -4,7 +4,7 @@
   * Attributes
   * Steps
   * Initialization/Cleanup
-  * [Runners](Runners)
-  * [Reporters](Reporters)
-  * [Configuration](Configuration)
-  * Customization
+* [Runners](Runners)
+* [Reporters](Reporters)
+* [Configuration](Configuration)
+* Customization
