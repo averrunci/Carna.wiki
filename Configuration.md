@@ -1,6 +1,6 @@
 The configuration of the runner of Carna can be defined with json file (described below). The default json file name is "carna-runner-settings.json".
 
-```json
+```
 {
   "assemblies": [
     string
@@ -202,14 +202,16 @@ For example:
 ```json
 {
   "reporters": [
-    "reporter": {
-      "type": "Carna.Runner.Reporters.XmlFixtureReporter",
-      "options": {
-        "outputPath": "Results\\Results.xml"
+    {
+      "reporter": {
+        "type": "Carna.Runner.Reporters.XmlFixtureReporter",
+        "options": {
+          "outputPath": "Results\\Results.xml"
+        }
+      },
+      "formatter": {
+        "type": "Carna.Runner.Formatters.FixtureFormatter"
       }
-    },
-    "formatter": {
-      "type": "Carna.Runner.Formatters.FixtureFormatter"
     }
   ]
 }
