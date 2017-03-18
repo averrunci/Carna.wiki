@@ -23,7 +23,7 @@ For example:
 ```
 
 ## ConsoleFixtureReporter
-Reports fixture running results on the console. This is contained in the "CarnaConsoleRunner" assembly (for .NET Framework 4.6) or the "Carna.ConsoleRunner" assembly (for .NET Core).
+Reports fixture running results on the console. This is contained in the "CarnaConsoleRunner" assembly (for .NET Framework) or the "Carna.ConsoleRunner" assembly (for .NET Core).
 
 ### options
 
@@ -38,7 +38,7 @@ Specifies the value that indicates whether to report the status. The default val
 
 For example:
 
-(.NET Framework 4.6)
+(.NET Framework)
 ```json
 {
   "reporters": [
