@@ -10,10 +10,12 @@ For example:
 ```json
 {
     "reporters": [
-      "reporter": {
-        "type": "Carna.Runner.Reporters.XmlFixtureFormatter",
-        "options": {
-          "outputPath": "Results\\Results.xml"
+      {
+        "reporter": {
+          "type": "Carna.Runner.Reporters.XmlFixtureFormatter",
+          "options": {
+            "outputPath": "Results\\Results.xml"
+          }
         }
       }
     ]
