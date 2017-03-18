@@ -2,7 +2,7 @@
 * Getting Started
 * Features
   * Attributes
-  * Steps
+  * [Steps](Steps)
   * [Initialization and Cleanup](Initialization-and-Cleanup)
 * [Runners](Runners)
 * [Reporters](Reporters)
