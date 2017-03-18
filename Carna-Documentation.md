@@ -3,7 +3,7 @@
 * Features
   * Attributes
   * Steps
-  * Initialization/Cleanup
+  * [Initialization/Cleanup](Initialization-Cleanup)
 * [Runners](Runners)
 * [Reporters](Reporters)
 * [Configuration](Configuration)
