@@ -26,7 +26,7 @@ The execution order is
 1. CustomerSpec.Ex02 method
 1. CustomerSpec.Dispose method
 
-If the fixture has a parent fixture, a constructor of the parent fixture is performed before all fixture methods of the fixture are performed.
+If the fixture has a parent fixture, a constructor of the parent fixture is performed before all fixture methods of the fixture are performed and IDisposable.Dispose method of the parent fixture is performed after all fixture methods of the fixture are performed.
 
 For example:
 ```c#
