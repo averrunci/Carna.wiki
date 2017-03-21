@@ -6,7 +6,7 @@ Attribute|Description
 ---------|-----------
 [AssemblyFixture Attribute](AssemblyFixture-Attribute)|Specifies an assembly as an assembly fixture.
 [Specification Attribute](Specification-Attribute)|Specifies a class as a specification fixture.
-Feature Attribute|Specifies a class as a feature fixture.
+[Feature Attribute](Feature-Attribute)|Specifies a class as a feature fixture.
 Context Attribute|Specifies a class as a context fixture.
 Requirement Attribute|Specifies a class as a requirement fixture.
 Story Attribute|Specifies a class as a story fixture.
