@@ -39,6 +39,7 @@ class StackSpec
     [Context("When a Stack is full")]
     class StackIsFull
     {
+        ...
     }
 }
 ```
@@ -53,5 +54,6 @@ class StackSpec
 [Context("When a Stack is full")]
 class StackIsFull
 {
+    ...
 }
 ```
