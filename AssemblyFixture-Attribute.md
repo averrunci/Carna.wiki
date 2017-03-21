@@ -10,7 +10,7 @@ Description|Specifies a description of an assembly.
 Tag|Specifies a tag to filter an assembly.
 Benefit|Specifies a benefit about an assembly.
 Role|Specifies a role about an assembly.
-Feature|Specifies a feature about an assembly
+Feature|Specifies a feature about an assembly.
 CanRunParallel|Specifies a value that indicates whether child fixtures can be run in parallel. The default value is false.
 
 For example:
