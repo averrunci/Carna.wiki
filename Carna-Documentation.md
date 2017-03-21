@@ -7,4 +7,4 @@
 * [Runners](Runners)
 * [Reporters](Reporters)
 * [Configuration](Configuration)
-* Customization
+* [Customization](Customization)
