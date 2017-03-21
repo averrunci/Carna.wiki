@@ -7,7 +7,7 @@ The available properties are as follows.
 Property|Description
 --------|-----------
 Description|Specifies a description of an assembly.
-Tag|Specifies a tag to filter a fixture.
+Tag|Specifies a tag to filter an assembly.
 Benefit|Specifies a benefit about an assembly.
 Role|Specifies a role about an assembly.
 Feature|Specifies a feature about an assembly
