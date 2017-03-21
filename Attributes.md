@@ -4,7 +4,7 @@ The available attributes are as follows.
 
 Attribute|Description
 ---------|-----------
-AssemblyFixture Attribute|Specifies an assembly as an assembly fixture.
+[AssemblyFixture Attribute](AssemblyFixture-Attribute)|Specifies an assembly as an assembly fixture.
 Specification Attribute|Specifies a class as a specification fixture.
 Feature Attribute|Specifies a class as a feature fixture.
 Context Attribute|Specifies a class as a context fixture.
