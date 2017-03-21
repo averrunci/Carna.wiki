@@ -12,4 +12,4 @@ Attribute|Description
 [Story Attribute](Story-Attribute)|Specifies a class as a story fixture.
 [Example Attribute](Example-Attribute)|Specifies a method as an example fixture.
 [Scenario Attribute](Scenario-Attribute)|Specifies a method as a scenario fixture.
-Parameter Attribute|Specifies a field, property, or method as a parameter to child fixtures.
+[Parameter Attribute](Parameter-Attribute)|Specifies a field, property, or method as a parameter to child fixtures.
