@@ -39,6 +39,7 @@ class TicTacToeFeature
     [Requirement("The result is a draw when all the boxes are filled")]
     class Requirement01
     {
+        ...
     }
 }
 ```
@@ -53,5 +54,6 @@ class TicTacToeFeature
 [Requirement("The result is a draw when all the boxes are filled")]
 class TicTacToeFeature_Requirement01
 {
+    ...
 }
 ```
