@@ -1,4 +1,4 @@
-This attribute specifies a class as a context fixture.
+This attribute specifies a class as a requirement fixture.
 
 A fixture specified by this attribute is a container fixture. When a container fixture has another one, a container fixture does not run any fixture methods. Therefore, if a fixture is defined as follows,
 ```c#
