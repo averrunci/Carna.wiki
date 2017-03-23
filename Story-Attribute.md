@@ -1,22 +1,5 @@
 This attribute specifies a class as a story fixture.
 
-A fixture specified by this attribute is a container fixture. When a container fixture has another one, a container fixture does not run any fixture methods. Therefore, if a fixture is defined as follows,
-```c#
-[Story]
-class Story01
-{
-    [Story]
-    class SubStory01 {}
-
-    [Example]
-    void Ex01() {}
-
-    [Example]
-    void Ex02() {}
-}
-```
-the Ex01 and Ex02 methods are not run.
-
 Carna does not search a class (not a nested class) specified by this attribute as a fixture to be run. It can be searched when the member (property or field) is defined using its type.
 
 The available properties are as follows.
