@@ -1,22 +1,5 @@
 This attribute specifies a class as a feature fixture.
 
-A fixture specified by this attribute is a container fixture. When a container fixture has another one, a container fixture does not run any fixture methods. Therefore, if a fixture is defined as follows,
-```c#
-[Feature]
-class SalesFeature
-{
-    [Feature]
-    class ProductFeature {}
-
-    [Example]
-    void Ex01() {}
-
-    [Example]
-    void Ex02() {}
-}
-```
-the Ex01 and Ex02 methods are not run.
-
 Carna searches a class specified by this attribute and fixtures that it contains as a fixture to be run. But a nested class specified by this attribute is excluded.
 
 The available properties are as follows.
