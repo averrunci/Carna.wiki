@@ -14,12 +14,12 @@ PM> Install-Package CarnaConsoleRunner
 
 1. Creates the console application.
 ```
-dotnet new console
+> dotnet new console
 ```
 
 2. Add the Carna.ConsoleRunner package.
 ```
-dotnet add package Carna.ConsoleRunner
+> dotnet add package Carna.ConsoleRunner
 ```
 
 3. Fixes Program.cs as follows.
@@ -84,4 +84,49 @@ For example:
 ```
 ```
 > CarnaConsoleRunner.exe /s:settings.json
+```
+
+## Carna UWP Runner
+
+### Installation
+
+1. Creates the Blank App (Universal Windows).
+
+2. Adds the Carna.UwpRunner package.
+```
+PM> Install-Package Carna.UwpRunner
+```
+
+3. Fixes App.xaml.cs as follows.
+```cs
+using Windows.ApplicationModel.Activation;
+using Windows.UI.Xaml;
+
+using Carna.UwpRunner;
+
+namespace Lib.Spec
+{
+    sealed static class App : Application
+    {
+        public App()
+        {
+            InitializeComponent();
+        }
+
+        protected override void OnLaunched(LaunchActivatedEventArgs e)
+        {
+            Window.Current.Activate();
+            CarnaUwpRunner.Run();
+        }
+    }
+}
+```
+
+4. Adds "carna-runner-settings.json" file as Content and specifies the assembly name.
+```json
+{
+  "assemblies": [
+    "Lib.Spec.exe"
+  ]
+}
 ```
