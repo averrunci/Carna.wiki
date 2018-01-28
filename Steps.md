@@ -63,7 +63,7 @@ Describes the expectation of the behavior.
 
 The assertion is specified with the expression of a function that returns boolean value or an action that throws an exception if the assertion is failed. However, an assertion method is not defined in Carna, you should implement them or use an assertion framework such as [FluentAssertions](http://www.fluentassertions.com).
 
-If you want to assert the exception that is thrown in the When step, you can use the assertion that has it as a parameter.
+If you want to assert the exception that is thrown in the When step, you can use the assertion that has it as a parameter or use the assertion with an exception type parameter.
 
 For example:
 ```c#
@@ -77,6 +77,12 @@ Then("InvalidOperationException should be thrown", exc => exc.GetType() == typeo
 ```
 ```c#
 Then("the inner exception of the exception should be null", exc => exc.InnerException.Should().BeNull()); // use FluentAssertions
+```
+```c#
+Then<InvalidOperationException>("InvalidOperationException should be thrown");
+```
+```c#
+Then<InvalidOperationException>("the inner exception of the exception should be null", exc => exc.InnerException.Should().BeNull()); // use FluentAssertions
 ```
 
 Note 1: Then step must be after When step. If not, InvalidFixtureStepException is thrown and the step is failed.
