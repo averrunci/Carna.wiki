@@ -16,3 +16,4 @@ Attribute|Description
 [Sample Attribute](Sample-Attribute)|Provides sample data or its source.
 [Background Attribute](Background-Attribute)|Provides a background of a fixture.
 [Culture Attribute](Culture-Attribute)|Sets the current culture during running a fixture.
+[UICulture Attribute](UICulture-Attribute)|Sets the current UI culture during running a fixture.
