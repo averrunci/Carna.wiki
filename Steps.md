@@ -93,7 +93,7 @@ Note 3: When the expression of the assertion is the MethodCallExpression that is
 
 Note 4: When the expression of the assertion is the MethodCallExpression that is Equals(object1, object2), you should specify that the first parameter object is an actual value and the second parameter object is an expected value. If the assertion is failed, the failure description is the following format: "expected: {the second parameter object} but was: {the first parameter object}.
 
-Note 5: If you specify only a description, the result will be pending.
+Note 5: If you specify only a description, the result will be pending. But when an exception type is specified an assertion that asserts whether the thrown exception is equal to the specified exception type is executed. 
 
 ### Note step
 Describes the note that you want to output during the step running.
