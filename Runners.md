@@ -130,3 +130,42 @@ namespace Lib.Spec
   ]
 }
 ```
+
+### Configuration
+In addition to the default options, the following options can be specified.
+
+#### autoExit
+Type: boolean
+
+Specifies the value that indicates whether to exit the application automatically after the running of CarnaUwpRunner is completed. The default value is false.
+
+For example:
+```json
+{
+  "autoExit": true
+}
+```
+
+#### formatter
+Type: Object
+
+Specifies the formatter to format a fixture running result.
+
+##### type
+Type: String
+
+Specifies the assembly-qualified name of the formatter that implements IFixtureFormatter interface.
+
+##### options
+Type: Object
+
+Specifies options for the formatter. The options property is applied if the formatter class has a constructor that has a parameter of IDictionary<string, string>.
+
+For example:
+```json
+{
+  "formatter": {
+    "type": "Carna.Runner.Formatters.FixtureFormatter"
+  }
+}
+```
