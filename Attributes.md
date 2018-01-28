@@ -14,3 +14,4 @@ Attribute|Description
 [Scenario Attribute](Scenario-Attribute)|Specifies a method as a scenario fixture.
 [Parameter Attribute](Parameter-Attribute)|Specifies a field, property, or method as a parameter to child fixtures.
 [Sample Attribute](Sample-Attribute)|Provides sample data or its source.
+[Background Attribute](Background-Attribute)|Provides a background of a fixture.
