@@ -75,6 +75,9 @@ Specifies the carna runner settings file path. (Short form: /s)
 #### /filter:&lt;patter&gt;
 Specifies the pattern of the full name of the fixture method or tag with the regular expression. (Short form: /f)
 
+#### /nodomain
+Specifies that no domain is created and the fixtures are run in the primary domain. If not specified, the separate domain is created for each assembly and the fixtures are run in it.
+
 #### /help
 Displays the usage message. (Short form: /h or /?)
 
