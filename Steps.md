@@ -47,7 +47,7 @@ Note 2: If you specify only a description, the result will be pending.
 ### When step
 Describes the behavior.
 
-The behavior is specified with an Action delegate.
+The behavior is specified with an Action delegate. The time-out value can also be specified.
 
 For example:
 ```c#
@@ -56,6 +56,13 @@ When("user adds the product to the cart", () => Cart.AddProduct(Product));
 ```c#
 When("user checks out", async () => await Cart.Checkout());
 ```
+```c#
+When("user adds the product to the cart", 300, () => Cart.AddProduct(Product));
+```
+```c#
+When("user checks out", TimeSpan.FromMilliseconds(500), async () => await Cart.Checkout());
+```
+
 Note: If you specify only a description, the result will be pending.
 
 ### Then step
