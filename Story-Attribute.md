@@ -13,6 +13,7 @@ Role|Specifies a role about a fixture.
 Feature|Specifies a feature about a fixture.
 CanRunParallel|Specifies a value that indicates whether child fixtures can be run in parallel. The default value is false.
 IsRootFixture|Specifies a value that indicates whether this fixture is searched as a fixture to be run. The default value is false.
+RequiresSta|Specifies a value that indicates whether to run this fixture in a single thread apartment. The default value is false.
 
 For examlple:
 ```c#
