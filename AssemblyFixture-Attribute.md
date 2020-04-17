@@ -12,6 +12,7 @@ Benefit|Specifies a benefit about an assembly.
 Role|Specifies a role about an assembly.
 Feature|Specifies a feature about an assembly.
 CanRunParallel|Specifies a value that indicates whether child fixtures can be run in parallel. The default value is false.
+RequiresSta|Specifies a value that indicates whether to run fixtures in a single thread apartment. The default value is false.
 
 For example:
 ```c#
