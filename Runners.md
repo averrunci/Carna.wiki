@@ -17,7 +17,7 @@ PM> Install-Package CarnaConsoleRunner
 > dotnet new console
 ```
 
-2. Add the Carna.ConsoleRunner package.
+2. Adds the Carna.ConsoleRunner package.
 ```
 > dotnet add package Carna.ConsoleRunner
 ```
@@ -54,6 +54,40 @@ namespace Lib.Spec
 }
 ```
 
+#### .NET Tool
+
+1. Creates a tool manifest file.
+
+```
+> dotnet new tool-manifest
+```
+
+2. Installs the carna-runner.
+
+```
+> dotnet tool install carna-runner
+```
+
+3. Adds the CopyLocalLockFileAssemblies section in the project file as follows.
+
+```xml
+<PropertyGroup>
+  <TargetFramework>netstandard2.0</TargetFramework>
+  <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+</PropertyGroup>
+```
+
+4. Adds the PrivateAssets and the ExcludeAssets section in the project file as follows.
+
+```xml
+<ItemGroup>
+  <PackageReference Include="Carna" Version="1.7.2">
+    <PrivateAssets>all</PrivateAssets>
+    <ExcludeAssets>runtime</ExculdeAssets>
+  </PackageReference>
+</ItemGroup>
+```
+
 ### Usage
 
 (.NET Framework 4.6)
@@ -63,6 +97,10 @@ namespace Lib.Spec
 (.NET Core)
 ```
 > dotnet run [options] [assembly file]
+```
+(.NET Tool)
+```
+> dotnet carna-runner [options] [assembly file]
 ```
 
 If an assembly or settings file is not specified, the console runner uses the settings file the name of which is "carna-runner-settings.json" in the current working directory.
