@@ -107,4 +107,5 @@ The classes inherited from the AssertionProperty class defined provided by the C
 |LessThanOrEqualAssertionProperty|asserts whether a value is less than or equal to an actual value.|
 |GreaterThanAssertionProperty|asserts whether a value is greater than an actual value.|
 |GreaterThanOrEqualAssertionProperty|asserts whether a value is greater than or equal to an actual value.|
+|EnumerableAssertionProperty|asserts whether an enumerable is sequence equal to an actual enumerable.|
 |ActualValueProperty|uses to specify an actual value and can't assert any other assertion properties.|
