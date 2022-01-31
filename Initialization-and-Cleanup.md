@@ -89,3 +89,22 @@ class CustomerSpec
     }
 }
 ```
+
+If you want to define the cleanup of the fixture asynchronously, you can implement IAsyncDisposable interface and define it in IAsyncDisposable.DisposeAsync method.
+
+For example:
+```c#
+[Specification]
+class CustomerSpec : IAsyncDisposable
+{
+    public CustomerSpec() {}
+
+    public async ValueTask DisposeAsync() {}
+
+    [Example]
+    void Ex01() {}
+
+    [Example]
+    void Ex02() {}
+}
+```
