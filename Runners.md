@@ -210,3 +210,85 @@ For example:
   }
 }
 ```
+
+## Carna WinUI Runner
+
+### Installation
+
+1. Creates the Blank App (WinUI).
+
+2. Adds the Carna.WinUIRunner package.
+```
+PM> Install-Package Carna.WinUIRunner
+```
+
+3. Fixes App.xaml.cs as follows.
+```cs
+using Windows.UI.Xaml;
+
+using Carna.WinUIRunner;
+
+namespace Lib.Spec
+{
+    sealed static class App : Application
+    {
+        public App()
+        {
+            InitializeComponent();
+        }
+
+        protected override void OnLaunched(LaunchActivatedEventArgs e)
+        {
+            CarnaWinUIRunner.Run();
+        }
+    }
+}
+```
+
+4. Adds "carna-runner-settings.json" file as Content and specifies the assembly name.
+```json
+{
+  "assemblies": [
+    "Lib.Spec.exe"
+  ]
+}
+```
+
+### Configuration
+In addition to the default options, the following options can be specified.
+
+#### autoExit
+Type: boolean
+
+Specifies the value that indicates whether to exit the application automatically after the running of CarnaWinUIRunner is completed. The default value is false.
+
+For example:
+```json
+{
+  "autoExit": true
+}
+```
+
+#### formatter
+Type: Object
+
+Specifies the formatter to format a fixture running result.
+
+##### type
+Type: String
+
+Specifies the assembly-qualified name of the formatter that implements IFixtureFormatter interface.
+
+##### options
+Type: Object
+
+Specifies options for the formatter. The options property is applied if the formatter class has a constructor that has a parameter of IDictionary<string, string>.
+
+For example:
+```json
+{
+  "formatter": {
+    "type": "Carna.Runner.Formatters.FixtureFormatter"
+  }
+}
+```
