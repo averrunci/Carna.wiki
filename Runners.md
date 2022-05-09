@@ -147,7 +147,7 @@ using Carna.UwpRunner;
 
 namespace Lib.Spec
 {
-    sealed static class App : Application
+    public partial class App : Application
     {
         public App()
         {
@@ -230,7 +230,7 @@ using Carna.WinUIRunner;
 
 namespace Lib.Spec
 {
-    sealed static class App : Application
+    public partial class App : Application
     {
         public App()
         {
