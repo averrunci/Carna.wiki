@@ -116,6 +116,9 @@ Specifies the pattern of the full name of the fixture method or tag with the reg
 #### /nodomain
 Specifies that no domain is created and the fixtures are run in the primary domain. If not specified, the separate domain is created for each assembly and the fixtures are run in it.
 
+#### /pause
+Specifies to wait for a user input before running the fixtures, allowing to attach a debugger. (Short form: /p)
+
 #### /help
 Displays the usage message. (Short form: /h or /?)
 
