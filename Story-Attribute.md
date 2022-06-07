@@ -7,6 +7,7 @@ The available properties are as follows.
 Property|Description
 --------|-----------
 Description|Specifies a description of a fixture.
+Fixtures|Specifies types of fixtures that are contained by a fixture.
 Tag|Specifies a tag to filter a fixture.
 Benefit|Specifies a benefit about a fixture.
 Role|Specifies a role about a fixture.
@@ -48,6 +49,29 @@ class OnlineMembershipRenewal
 {
     [Story]
     ProvidingSecurePassword Story01 { get; }    
+}
+
+[Story(
+    "Providing a secure password when registering",
+    Benefit = "to avoid hackers compromising member accounts",
+    Role = "the systems administrator",
+    Feature = "new members to provide a secure password when they register"
+)]
+class ProvidingSecurePassword
+{
+    ...
+}
+```
+```c#
+[Feature(
+    "Online membership renewal",
+    typeof(ProvidingSecurePassword)
+    Benefit = "to reduce lost sales from lapsing memberships",
+    Role = "Flying High sales manager",
+    Feature = "members to be able to renew their membership online"
+)]
+class OnlineMembershipRenewal
+{
 }
 
 [Story(
