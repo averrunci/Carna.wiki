@@ -7,6 +7,7 @@ The available properties are as follows.
 Property|Description
 --------|-----------
 Description|Specifies a description of a fixture.
+Fixtures|Specifies types of fixtures that are contained by a fixture.
 Tag|Specifies a tag to filter a fixture.
 Benefit|Specifies a benefit about a fixture.
 Role|Specifies a role about a fixture.
@@ -33,6 +34,21 @@ class StackSpec
 {
     [Context]
     StackIsFull Context01 { get; }    
+}
+
+[Context("When a Stack is full")]
+class StackIsFull
+{
+    ...
+}
+```
+```c#
+[Specification(
+    "Stack specification"
+    typeof(StackIsFull)
+)]
+class StackSpec
+{
 }
 
 [Context("When a Stack is full")]
