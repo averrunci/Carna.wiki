@@ -7,6 +7,7 @@ The available properties are as follows.
 Property|Description
 --------|-----------
 Description|Specifies a description of a fixture.
+Fixtures|Specifies types of fixtures that are contained by a fixture.
 Tag|Specifies a tag to filter a fixture.
 Benefit|Specifies a benefit about a fixture.
 Role|Specifies a role about a fixture.
@@ -33,6 +34,21 @@ class TicTacToeFeature
 {
     [Requirement]
     TicTacToeFeature_Requirement01 Requirement01 { get; }    
+}
+
+[Requirement("The result is a draw when all the boxes are filled")]
+class TicTacToeFeature_Requirement01
+{
+    ...
+}
+```
+```c#
+[Feature(
+    "Tic-Tac-Toe"
+    typeof(TicTacToeFeature_Requirement01)
+)]
+class TicTacToeFeature
+{
 }
 
 [Requirement("The result is a draw when all the boxes are filled")]
